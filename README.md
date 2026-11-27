@@ -13,6 +13,7 @@ Blue-black ink with a mint accent. Every file here uses the same palette.
 | [zen-linear](https://github.com/praxis-labs-io/zen-linear) | built in as `zen_ink` |
 | [zen-octo](https://github.com/praxis-labs-io/zen-octo) | `zen-octo/zen-ink.yml` |
 | [lazygit](https://github.com/jesseduffield/lazygit) | `lazygit/zen-ink.yml` |
+| [lazydocker](https://github.com/jesseduffield/lazydocker) | `lazydocker/zen-ink.yml` |
 | [yazi](https://github.com/sxyazi/yazi) | `yazi/zen-ink.yazi` |
 | [btop](https://github.com/aristocratos/btop) | `btop/zen-ink.theme` |
 | [fzf](https://github.com/junegunn/fzf) | `fzf/zen-ink.sh` |
@@ -71,6 +72,10 @@ layer the file over yours, later files winning:
 ```sh
 LG_CONFIG_FILE="$HOME/.config/lazygit/config.yml,/path/to/zen-ink/lazygit/zen-ink.yml" lazygit
 ```
+
+### lazydocker
+
+Paste the `gui` block from `lazydocker/zen-ink.yml` into lazydocker's `config.yml`.
 
 ### yazi
 

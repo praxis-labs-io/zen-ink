@@ -1,0 +1,7 @@
+# Zen Ink for lazydocker. Paste the gui block into your lazydocker config.yml.
+gui:
+  theme:
+    activeBorderColor: ["#6ee6b8", bold]
+    inactiveBorderColor: ["#4a5468"]
+    selectedLineBgColor: ["#1c2536"]
+    optionsTextColor: ["#6ee6b8"]
