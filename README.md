@@ -14,6 +14,7 @@ Blue-black ink with a mint accent. Every file here uses the same palette.
 | [zen-octo](https://github.com/praxis-labs-io/zen-octo) | `zen-octo/zen-ink.yml` |
 | [lazygit](https://github.com/jesseduffield/lazygit) | `lazygit/zen-ink.yml` |
 | [yazi](https://github.com/sxyazi/yazi) | `yazi/zen-ink.yazi` |
+| [btop](https://github.com/aristocratos/btop) | `btop/zen-ink.theme` |
 
 ## Palette
 
@@ -86,6 +87,18 @@ dark = "zen-ink"
 ```
 
 A key set in `theme.toml` itself beats the flavor, so remove any color you set there.
+
+### btop
+
+Copy the theme into btop's themes folder:
+
+```sh
+mkdir -p ~/.config/btop/themes
+cp /path/to/zen-ink/btop/zen-ink.theme ~/.config/btop/themes/
+```
+
+Then set `color_theme = "zen-ink"` in `~/.config/btop/btop.conf`, or pick it under
+Options.
 
 ## License
 
