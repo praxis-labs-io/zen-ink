@@ -10,6 +10,7 @@ Blue-black ink with a mint accent. Every file here uses the same palette.
 | --- | --- |
 | [ZenTerm](https://github.com/praxis-labs-io/zen-term) | `zenterm/zen-ink` |
 | [Neovim](https://github.com/praxis-labs-io/zen-theme.nvim) | the `zen-ink` colorscheme in zen-theme.nvim |
+| [zen-linear](https://github.com/praxis-labs-io/zen-linear) | built in as `zen_ink` |
 | [zen-octo](https://github.com/praxis-labs-io/zen-octo) | `zen-octo/zen-ink.yml` |
 | [lazygit](https://github.com/jesseduffield/lazygit) | `lazygit/zen-ink.yml` |
 | [yazi](https://github.com/sxyazi/yazi) | `yazi/zen-ink.yazi` |
@@ -48,6 +49,10 @@ file there shadows the bundled theme of the same name.
 
 Install [zen-theme.nvim](https://github.com/praxis-labs-io/zen-theme.nvim). It ships the
 `zen-ink` colorscheme and switches to it when ZenTerm runs Zen Ink.
+
+### zen-linear
+
+Set `"theme": "zen_ink"` in `~/.config/zen-linear/config.json`.
 
 ### zen-octo
 
