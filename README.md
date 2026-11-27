@@ -12,12 +12,14 @@ Blue-black ink with a mint accent. Every file here uses the same palette.
 | [Neovim](https://github.com/praxis-labs-io/zen-theme.nvim) | the `zen-ink` colorscheme in zen-theme.nvim |
 | [zen-linear](https://github.com/praxis-labs-io/zen-linear) | built in as `zen_ink` |
 | [zen-octo](https://github.com/praxis-labs-io/zen-octo) | `zen-octo/zen-ink.yml` |
+| [zen-review](https://github.com/praxis-labs-io/zen-review) | `zen-review/zen-ink.json` |
 | [lazygit](https://github.com/jesseduffield/lazygit) | `lazygit/zen-ink.yml` |
 | [lazydocker](https://github.com/jesseduffield/lazydocker) | `lazydocker/zen-ink.yml` |
 | [yazi](https://github.com/sxyazi/yazi) | `yazi/zen-ink.yazi` |
 | [btop](https://github.com/aristocratos/btop) | `btop/zen-ink.theme` |
 | [fzf](https://github.com/junegunn/fzf) | `fzf/zen-ink.sh` |
 | [bat](https://github.com/sharkdp/bat) | `bat/zen-ink.tmTheme` |
+| [Chroma](https://github.com/alecthomas/chroma) | `chroma/zen-ink.xml` |
 
 ## Palette
 
@@ -63,6 +65,12 @@ Set `"theme": "zen_ink"` in `~/.config/zen-linear/config.json`.
 Merge the `theme` block from `zen-octo/zen-ink.yml` into `~/.zen-octo/config.yml`.
 zen-octo builds its colors from the terminal it runs in, so inside ZenTerm on Zen
 Ink it is close already. The file pins Zen Ink in any terminal.
+
+### zen-review
+
+Copy `zen-review/zen-ink.json` to the path `zen-review config path` prints, or merge
+its keys into the file there. zen-review bundles the `zen-ink` syntax style, so
+`syntaxTheme` needs nothing else. The file pins Zen Ink in any terminal.
 
 ### lazygit
 
@@ -122,6 +130,11 @@ bat cache --build
 
 Then add `--theme=zen-ink` to `$(bat --config-file)`. fzf previews that run through
 bat pick it up too.
+
+### Chroma
+
+`chroma/zen-ink.xml` is a Chroma XML style, for any tool built on Chroma that loads
+styles from a file. zen-review already bundles it.
 
 ## License
 
