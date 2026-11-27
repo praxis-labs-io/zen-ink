@@ -15,6 +15,8 @@ Blue-black ink with a mint accent. Every file here uses the same palette.
 | [lazygit](https://github.com/jesseduffield/lazygit) | `lazygit/zen-ink.yml` |
 | [yazi](https://github.com/sxyazi/yazi) | `yazi/zen-ink.yazi` |
 | [btop](https://github.com/aristocratos/btop) | `btop/zen-ink.theme` |
+| [fzf](https://github.com/junegunn/fzf) | `fzf/zen-ink.sh` |
+| [bat](https://github.com/sharkdp/bat) | `bat/zen-ink.tmTheme` |
 
 ## Palette
 
@@ -99,6 +101,22 @@ cp /path/to/zen-ink/btop/zen-ink.theme ~/.config/btop/themes/
 
 Then set `color_theme = "zen-ink"` in `~/.config/btop/btop.conf`, or pick it under
 Options.
+
+### fzf
+
+Source `fzf/zen-ink.sh` after you set your own `FZF_DEFAULT_OPTS`, or copy its
+`--color` lines into them.
+
+### bat
+
+```sh
+mkdir -p "$(bat --config-dir)/themes"
+cp /path/to/zen-ink/bat/zen-ink.tmTheme "$(bat --config-dir)/themes/"
+bat cache --build
+```
+
+Then add `--theme=zen-ink` to `$(bat --config-file)`. fzf previews that run through
+bat pick it up too.
 
 ## License
 
