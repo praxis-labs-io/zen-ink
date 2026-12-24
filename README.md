@@ -60,12 +60,13 @@ Zen Paper:
 | Muted | `#667083` |
 | Accent (cobalt) | `#2f5dd3` |
 | Jade | `#0a7355` |
-| Amber | `#855d00` |
+| Amber | `#d99000` |
 | Coral | `#b5344a` |
 | Violet | `#7a48c6` |
 | Cyan | `#087083` |
 
 On Zen Paper both subtle and muted are text colors, and each holds 4.5:1 on the background.
+So does every hue but amber, which stays bright enough to read as a warm yellow.
 
 ## Install
 
