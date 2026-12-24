@@ -21,6 +21,14 @@ Blue-black ink with a mint accent. Every file here uses the same palette.
 | [bat](https://github.com/sharkdp/bat) | `bat/zen-ink.tmTheme` |
 | [Chroma](https://github.com/alecthomas/chroma) | `chroma/zen-ink.xml` |
 
+Zen Paper is its light counterpart: warm paper, blue-black ink and a cobalt accent. It
+covers ZenTerm and Neovim so far.
+
+| Tool | Where |
+| --- | --- |
+| [ZenTerm](https://github.com/praxis-labs-io/zen-term) | `zenterm/zen-paper` |
+| [Neovim](https://github.com/praxis-labs-io/zen-theme.nvim) | the `zen-paper` colorscheme in zen-theme.nvim |
+
 ## Palette
 
 | Role | Color |
@@ -40,6 +48,25 @@ Blue-black ink with a mint accent. Every file here uses the same palette.
 
 Muted is for borders and rules. Text that should step back takes subtle.
 
+Zen Paper:
+
+| Role | Color |
+| --- | --- |
+| Background | `#f6f5f1` |
+| Surface | `#e7e6e2` |
+| Selection | `#d6ddec` |
+| Foreground | `#1f2738` |
+| Subtle | `#565f73` |
+| Muted | `#667083` |
+| Accent (cobalt) | `#2f5dd3` |
+| Jade | `#0a7355` |
+| Amber | `#855d00` |
+| Coral | `#b5344a` |
+| Violet | `#7a48c6` |
+| Cyan | `#087083` |
+
+On Zen Paper both subtle and muted are text colors, and each holds 4.5:1 on the background.
+
 ## Install
 
 ### ZenTerm
@@ -51,10 +78,14 @@ to match the mint the other tools here use.
 To edit the values, copy `zenterm/zen-ink` to `~/.config/zen-term/themes/zen-ink`. A
 file there shadows the bundled theme of the same name.
 
+Zen Paper works the same way: `theme = zen-paper`, with `zenterm/zen-paper` as the file to
+copy. ZenTerm bundles it from the release after 2.1.0.
+
 ### Neovim
 
 Install [zen-theme.nvim](https://github.com/praxis-labs-io/zen-theme.nvim). It ships the
-`zen-ink` colorscheme and switches to it when ZenTerm runs Zen Ink.
+`zen-ink` colorscheme and switches to it when ZenTerm runs Zen Ink. It ships `zen-paper`
+for Zen Paper too.
 
 ### zen-linear
 

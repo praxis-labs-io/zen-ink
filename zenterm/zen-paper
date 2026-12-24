@@ -1,0 +1,55 @@
+# Zen Paper: Zen Ink's light counterpart, written out in full.
+#
+# Warm paper with blue-black ink and a cobalt accent. The app bundles it, so
+# `theme = zen-paper` in `config` works without this file. Copy it to
+# ~/.config/zen-term/themes/zen-paper to edit the values: a file there shadows the
+# bundled one under the same name.
+#
+# This is a ghostty-format theme file, the same format as any theme from ghostty's
+# theme repo. Both the terminal and the chrome recolor from these values.
+
+# Base surfaces.
+background = #f6f5f1
+foreground = #1f2738
+cursor-color = #2f5dd3
+cursor-text = #f6f5f1
+selection-background = #d6ddec
+selection-foreground = #1f2738
+
+# The 16 ANSI colors, `palette = N=#rrggbb` (N = 0…15). A light theme mirrors the
+# ends: 0 is a light surface and 15 the deepest ink, with 7 and 8 the two text
+# colors that step back.
+# 0–7 normal:
+palette = 0=#e7e6e2
+palette = 1=#b5344a
+palette = 2=#0a7355
+palette = 3=#855d00
+palette = 4=#2f5dd3
+palette = 5=#7a48c6
+palette = 6=#087083
+palette = 7=#565f73
+# 8–15 bright:
+palette = 8=#667083
+palette = 9=#d02c4a
+palette = 10=#04805e
+palette = 11=#946800
+palette = 12=#2f64f1
+palette = 13=#8a4ae2
+palette = 14=#047b8f
+palette = 15=#0e1422
+
+# Chrome roles derived from the palette (for reference, not separate keys):
+#   accent       ← palette 4  (#2f5dd3, cobalt)
+#   cursor       ← the accent; `cursor-color` above is overridden
+#   info         ← palette 4  (#2f5dd3, cobalt)
+#   positive     ← palette 2  (#0a7355, jade)
+#   warning      ← palette 3  (#855d00, amber)
+#   destructive  ← palette 1  (#b5344a, coral)
+#
+# `accent` is the one you can repoint without editing this file: `accent-color`
+# in `config` sends it to any palette entry by ANSI hue name.
+
+# The Neovim colorscheme to wear alongside this theme, read by zen-theme.nvim:
+#
+#   https://github.com/praxis-labs-io/zen-theme.nvim
+nvim-colorscheme = zen-paper
